@@ -42,9 +42,9 @@ Instalação manual: copie `theme.conf`, `background.png` e `icons/` para
 - **Tempo de espera:** `timeout` em `theme.conf` (segundos; `-1` espera indefinidamente).
 - **Interface:** `hideui` controla o que fica oculto (ex.: acrescente `label` para
   esconder o nome do sistema).
-- **Logos nos discos:** os discos de Ubuntu e Windows não trazem logotipo. Componha o
-  logo oficial (branco, fundo transparente, ~48 px) em torno de (128, 72) dentro de
-  `icons/os_ubuntu.png` e `icons/os_win.png` com o editor de sua preferência.
+- **Logos nos discos:** os discos de Ubuntu e Windows já trazem o logo (branco, ~48 px,
+  centrado em (128, 44), na faixa acima do furo). Para trocar, desenhe o novo logo
+  (fundo transparente) nessa posição em `icons/os_ubuntu.png` e `icons/os_win.png`.
 - **Outros sistemas:** o rEFInd usa `os_unknown.png` quando não há ícone próprio.
   Para um novo sistema, adicione `os_<nome>.png` (256x256) em `icons/`.
 - **Texto do fundo:** "Browser" e as dicas `Enter` / `Esc` fazem parte do
